@@ -1,0 +1,22 @@
+{
+  "type": "logistic_regression",
+  "intercept": -0.098163,
+  "weights": {
+    "days_until_expiry": -0.212369,
+    "days_since_added": 0.07339,
+    "quantity": 0.11923,
+    "past_waste_rate": 3.012338
+  },
+  "category": {
+    "vegetables": 0.278827,
+    "protein": -0.184929,
+    "grains": -0.086782,
+    "dairy": 0.261158,
+    "other": -0.401506
+  },
+  "storage_location": {
+    "shelf": -0.087624,
+    "fridge": -0.005899,
+    "freezer": -0.039708
+  }
+}
